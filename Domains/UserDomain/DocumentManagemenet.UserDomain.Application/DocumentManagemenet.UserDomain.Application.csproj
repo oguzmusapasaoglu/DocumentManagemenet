@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Mapster" Version="7.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Core\DocumentManagemenet.Core.Infrastructure.Cache\DocumentManagemenet.Core.Infrastructure.Cache.csproj" />
+    <ProjectReference Include="..\DocumentManagemenet.UserDomain.Libraries\DocumentManagemenet.UserDomain.Libraries.csproj" />
+    <ProjectReference Include="..\DocumentManagemenet.UserDomain.Repositories\DocumentManagemenet.UserDomain.Repositories.csproj" />
+  </ItemGroup>
+
+</Project>

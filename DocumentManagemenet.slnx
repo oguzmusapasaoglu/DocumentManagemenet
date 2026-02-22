@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/DocumentManagemenet.Core.Common.Extensions/DocumentManagemenet.Core.Common.Extensions.csproj" />
+    <Project Path="Core/DocumentManagemenet.Core.Common/DocumentManagemenet.Core.Common.csproj" />
+    <Project Path="Core/DocumentManagemenet.Core.Dependency/DocumentManagemenet.Core.Dependency.csproj" />
+    <Project Path="Core/DocumentManagemenet.Core.Infrastructure.Cache/DocumentManagemenet.Core.Infrastructure.Cache.csproj" />
+    <Project Path="Core/DocumentManagemenet.Core.Infrastructure.Mongo/DocumentManagemenet.Core.Infrastructure.Mongo.csproj" />
+    <Project Path="Core/DocumentManagemenet.Core.Logging/DocumentManagemenet.Core.Logging.csproj" />
+    <Project Path="Core/DocumentManagemenet.Core.Middlewares/DocumentManagemenet.Core.Middlewares.csproj" />
+    <Project Path="Core/DocumentManagemenet.Core.Security/DocumentManagemenet.Core.Security.csproj" />
+  </Folder>
+  <Folder Name="/Domains/" />
+  <Folder Name="/Domains/AuthenticationDomain/">
+    <Project Path="Domains/AuthenticationDomain/DocumentManagemenet.AuthenticationDomain.Application/DocumentManagemenet.AuthenticationDomain.Application.csproj" Id="181c9be9-f421-4fb3-88ed-06fd252e645f" />
+  </Folder>
+  <Folder Name="/Domains/UserDomain/">
+    <Project Path="Domains/UserDomain/DocumentManagemenet.UserDomain.Application/DocumentManagemenet.UserDomain.Application.csproj" Id="6c98e056-07cd-47d6-9794-822cf314c1a0" />
+    <Project Path="Domains/UserDomain/DocumentManagemenet.UserDomain.Libraries/DocumentManagemenet.UserDomain.Libraries.csproj" Id="dd9aab2c-c5e7-4c23-ad8b-b3f02b2d3359" />
+    <Project Path="Domains/UserDomain/DocumentManagemenet.UserDomain.Repositories/DocumentManagemenet.UserDomain.Repositories.csproj" Id="60048737-18d4-49ca-9372-7b33d4c4a97b" />
+  </Folder>
+  <Project Path="DocumentManagemenet/DocumentManagemenet.csproj" />
+</Solution>
